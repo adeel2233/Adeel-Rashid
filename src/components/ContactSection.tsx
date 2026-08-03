@@ -167,20 +167,14 @@ export const ContactSection: React.FC = () => {
                     href={PERSONAL_INFO.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className={`px-3.5 py-2.5 rounded-xl border transition-all flex items-center gap-2 font-mono text-xs font-bold ${
+                    className={`p-3 rounded-xl border transition-all ${
                       isDark
-                        ? 'bg-white/5 border-white/10 hover:border-[#10B981] text-gray-200 hover:text-emerald-400'
-                        : 'bg-slate-100 border-slate-200 hover:border-emerald-500 text-slate-700 hover:text-emerald-700'
+                        ? 'bg-white/5 border-white/10 hover:border-[#00F5FF] text-gray-300 hover:text-[#00F5FF]'
+                        : 'bg-slate-100 border-slate-200 hover:border-sky-500 text-slate-700 hover:text-sky-700'
                     }`}
-                    title="View GitHub Profile (@adeelrashid)"
+                    title="GitHub"
                   >
-                    <img
-                      src={PERSONAL_INFO.profileImage}
-                      alt="Adeel Rashid GitHub"
-                      className="w-4 h-4 rounded-full object-cover border border-[#10B981]"
-                    />
-                    <Github className="w-4 h-4" />
-                    <span>GitHub</span>
+                    <Github className="w-5 h-5" />
                   </a>
                   <a
                     href={PERSONAL_INFO.linkedin}

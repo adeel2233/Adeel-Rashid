@@ -1,8 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { Download, Menu, X, Clock, MapPin, Sun, Moon, Atom, Calculator, Github } from 'lucide-react';
+import { Download, Menu, X, Clock, MapPin, Sun, Moon, Atom, Calculator } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
-import { PERSONAL_INFO } from '../data/portfolioData';
 
 interface NavbarProps {
   onOpenResume: () => void;
@@ -107,7 +106,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume }) => {
         }`}
       >
         <div className="flex items-center justify-between">
-          {/* Logo with Profile Pic */}
+          {/* Logo */}
           <a
             href="#hero"
             onClick={(e) => {
@@ -118,11 +117,9 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume }) => {
               isDark ? 'text-white' : 'text-slate-900'
             }`}
           >
-            <img
-              src={PERSONAL_INFO.profileImage}
-              alt={PERSONAL_INFO.fullName}
-              className="w-9 h-9 rounded-full object-cover object-top border-2 border-[#10B981] shadow-[0_0_15px_rgba(16,185,129,0.4)] group-hover:scale-105 transition-transform"
-            />
+            <span className="w-9 h-9 rounded-full bg-gradient-to-br from-[#10B981] via-[#6366F1] to-[#F59E0B] flex items-center justify-center text-slate-950 font-display font-extrabold text-sm group-hover:scale-105 transition-transform shadow-[0_0_15px_rgba(16,185,129,0.4)]">
+              AR
+            </span>
             <span className="hidden sm:inline uppercase font-extrabold tracking-tight">
               ADEEL <span className={isDark ? 'text-[#10B981]' : 'text-emerald-600'}>RASHID</span>
             </span>
@@ -196,27 +193,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume }) => {
             >
               {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
             </button>
-
-            {/* GitHub Profile Button with Avatar */}
-            <a
-              href={PERSONAL_INFO.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={`hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-xl border transition-all text-xs font-mono font-bold ${
-                isDark
-                  ? 'bg-white/5 border-white/10 text-gray-200 hover:border-[#10B981]/60 hover:text-emerald-400'
-                  : 'bg-slate-100 border-slate-300 text-slate-800 hover:bg-slate-200 hover:text-emerald-700'
-              }`}
-              title="View GitHub Profile (@adeelrashid)"
-            >
-              <img
-                src={PERSONAL_INFO.profileImage}
-                alt="GitHub Avatar"
-                className="w-4 h-4 rounded-full object-cover border border-[#10B981]"
-              />
-              <Github className="w-3.5 h-3.5 text-[#10B981]" />
-              <span className="hidden xl:inline">GitHub</span>
-            </a>
 
             {/* Resume Button */}
             <button

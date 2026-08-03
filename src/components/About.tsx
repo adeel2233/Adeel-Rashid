@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'motion/react';
 import { PERSONAL_INFO, STATS, EDUCATION_DATA } from '../data/portfolioData';
-import { GraduationCap, Target, Eye, CheckCircle, Github, ExternalLink } from 'lucide-react';
+import { GraduationCap, Target, Eye, CheckCircle } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
 import { LazyImage } from './LazyImage';
 
@@ -55,13 +55,7 @@ export const About: React.FC = () => {
           >
             <div className="relative rounded-3xl p-1.5 bg-gradient-to-b from-[#10B981]/50 via-[#6366F1]/40 to-[#F59E0B]/40 shadow-[0_0_50px_rgba(16,185,129,0.2)]">
               <div className={`rounded-[22px] p-4 overflow-hidden relative ${isDark ? 'bg-[#0B0F19]' : 'bg-white'}`}>
-                <a
-                  href={PERSONAL_INFO.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="relative overflow-hidden rounded-xl border border-white/10 group block cursor-pointer"
-                  title="Click to view GitHub Profile (@adeelrashid)"
-                >
+                <div className="relative overflow-hidden rounded-xl border border-white/10 group">
                   <LazyImage
                     src={PERSONAL_INFO.profileImage}
                     alt={PERSONAL_INFO.fullName}
@@ -69,25 +63,12 @@ export const About: React.FC = () => {
                     containerClassName="w-full h-[420px]"
                     className="w-full h-[420px] object-cover object-top rounded-xl shadow-2xl transition-transform duration-700 group-hover:scale-105"
                   />
-                  {/* Hover Overlay with GitHub Link Prompt */}
-                  <div className="absolute inset-0 bg-slate-950/70 opacity-0 group-hover:opacity-100 transition-opacity duration-300 backdrop-blur-[3px] flex flex-col items-center justify-center gap-2.5 text-white p-4 text-center">
-                    <div className="w-12 h-12 rounded-full bg-[#10B981]/20 border border-[#10B981] flex items-center justify-center text-[#10B981] shadow-lg">
-                      <Github className="w-6 h-6 animate-bounce" />
-                    </div>
-                    <span className="font-display font-bold text-base tracking-wide text-white">
-                      Visit GitHub Profile
-                    </span>
-                    <span className="text-xs font-mono text-emerald-400 flex items-center gap-1 bg-black/40 px-3 py-1 rounded-full border border-emerald-500/30">
-                      github.com/adeelrashid <ExternalLink className="w-3 h-3" />
-                    </span>
+                  {/* Floating Top Verified Pill */}
+                  <div className="absolute top-3 right-3 px-3 py-1 rounded-full bg-[#0B0F19]/80 border border-[#10B981]/50 backdrop-blur-md text-emerald-400 text-[11px] font-mono font-bold flex items-center gap-1.5 shadow-lg">
+                    <CheckCircle className="w-3.5 h-3.5 text-[#10B981]" />
+                    <span>Verified Developer</span>
                   </div>
-
-                  {/* Floating Top GitHub Verified Badge */}
-                  <div className="absolute top-3 right-3 px-3 py-1.5 rounded-full bg-[#0B0F19]/90 border border-[#10B981]/60 backdrop-blur-md text-emerald-400 text-[11px] font-mono font-bold flex items-center gap-1.5 shadow-lg group-hover:border-[#10B981] transition-colors">
-                    <Github className="w-3.5 h-3.5 text-white" />
-                    <span>GitHub @adeelrashid</span>
-                  </div>
-                </a>
+                </div>
 
                 {/* Physics Foundation Floating Badge */}
                 <div

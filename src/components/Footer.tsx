@@ -64,21 +64,14 @@ export const Footer: React.FC = () => {
                 href={PERSONAL_INFO.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={`px-3 py-2 rounded-xl transition-all hover:scale-105 flex items-center gap-2 text-xs font-mono font-bold ${
+                className={`p-2.5 rounded-xl transition-all hover:scale-105 ${
                   isDark
-                    ? 'bg-white/5 hover:bg-[#10B981] hover:text-slate-950 text-gray-300 border border-white/5'
-                    : 'bg-white hover:bg-emerald-600 hover:text-white text-slate-700 border border-slate-200 shadow-sm'
+                    ? 'bg-white/5 hover:bg-[#10B981] hover:text-slate-950 text-gray-400 border border-white/5'
+                    : 'bg-white hover:bg-emerald-600 hover:text-white text-slate-600 border border-slate-200 shadow-sm'
                 }`}
-                aria-label="GitHub Profile"
-                title="View GitHub Profile (@adeelrashid)"
+                aria-label="GitHub"
               >
-                <img
-                  src={PERSONAL_INFO.profileImage}
-                  alt="Adeel Rashid GitHub Avatar"
-                  className="w-4 h-4 rounded-full object-cover border border-[#10B981]"
-                />
                 <Github className="w-4 h-4" />
-                <span>GitHub</span>
               </a>
               <a
                 href={PERSONAL_INFO.linkedin}
