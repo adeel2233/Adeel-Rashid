@@ -3,12 +3,12 @@ import { Project, Skill, ExperienceItem, Service, Testimonial, BlogPost, Certifi
 export const PERSONAL_INFO = {
   fullName: "Syed Muhammad Adeel Rashid",
   shortName: "Adeel Rashid",
-  title: "Full Stack Web Developer & Digital Marketing Strategist",
-  tagline: "Bridging Full Stack Web Engineering, WordPress Architecture & ROI-Driven Digital Marketing",
+  title: "Digital Marketing Strategist",
+  tagline: "Bridging Web Engineering, WordPress Architecture & ROI-Driven Digital Marketing",
   location: "Pakistan",
   timeZone: "Asia/Karachi",
   email: "adeelrashidlqp@gmail.com",
-  phone: "+92 300 1234567", // realistic formatted contact
+  phone: "+92 301 6844324", // realistic formatted contact
   github: "https://github.com/adeelrashid",
   linkedin: "https://linkedin.com/in/adeelrashid",
   twitter: "https://x.com/adeelrashid_dev",
