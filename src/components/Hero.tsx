@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'motion/react';
 import { HeroSphere } from './3D/HeroSphere';
-import { ArrowRight, Download, Sparkles, Terminal, Code2, Cpu, CheckCircle2, Send } from 'lucide-react';
+import { ArrowRight, Download, Sparkles, Terminal, Code2, Cpu, CheckCircle2, Send, Github, ExternalLink } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
 import { PERSONAL_INFO } from '../data/portfolioData';
 
@@ -271,9 +271,32 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
                 location: <span className="text-amber-400">&quot;Pakistan&quot;</span>,
               </p>
               <p className="pl-4">
+                github: <a href={PERSONAL_INFO.github} target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:underline font-semibold tracking-wide inline-flex items-center gap-1">&quot;github.com/adeelrashid&quot; <ExternalLink className="w-3 h-3 text-[#10B981]" /></a>,
+              </p>
+              <p className="pl-4">
                 status: <span className="text-[#10B981]">&quot;Ready for Next Growth Project&quot;</span>
               </p>
               <p>&#125;;</p>
+            </div>
+
+            {/* GitHub Profile Banner Footer */}
+            <div className="mt-3 pt-3 border-t border-gray-800 flex items-center justify-between">
+              <a
+                href={PERSONAL_INFO.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 text-[11px] text-gray-300 hover:text-emerald-400 transition-colors group"
+                title="View GitHub Profile (@adeelrashid)"
+              >
+                <img
+                  src={PERSONAL_INFO.profileImage}
+                  alt="Adeel Rashid GitHub"
+                  className="w-5 h-5 rounded-full object-cover object-top border border-[#10B981]"
+                />
+                <Github className="w-3.5 h-3.5 text-[#10B981] group-hover:scale-110 transition-transform" />
+                <span className="font-mono">github.com/adeelrashid</span>
+              </a>
+              <span className="text-[10px] text-gray-500 font-mono">Verified Developer</span>
             </div>
           </div>
         </motion.div>
