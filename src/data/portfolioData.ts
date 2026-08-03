@@ -1,5 +1,7 @@
 import { Project, Skill, ExperienceItem, Service, Testimonial, BlogPost, Certificate, StatItem } from '../types';
 
+const profilePortrait = new URL('../assets/images/adeel-passport-portrait.jpg', import.meta.url).href;
+
 export const PERSONAL_INFO = {
   fullName: "Syed Muhammad Adeel Rashid",
   shortName: "Adeel Rashid",
@@ -12,7 +14,7 @@ export const PERSONAL_INFO = {
   github: "https://github.com/adeelrashid",
   linkedin: "https://linkedin.com/in/adeelrashid",
   twitter: "https://x.com/adeelrashid_dev",
-  profileImage: "/src/assets/images/profile_headshot_1785689371132.jpg",
+  profileImage: profilePortrait,
   bio: `I am a passionate Full Stack Web Developer and Digital Marketing Strategist specializing in building high-performance websites, custom WordPress CMS solutions, and conversion-optimized digital growth campaigns.
 
 I fuse technical web engineering with data-driven digital marketing to turn visitors into loyal customers, scale search engine visibility, and maximize business ROI.
